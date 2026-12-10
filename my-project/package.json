@@ -4,10 +4,10 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview"
-},
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -40,5 +40,9 @@
     "testMatch": [
       "**/tests/**/*.js"
     ]
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "protobufjs@7.6.6": true
   }
 }
