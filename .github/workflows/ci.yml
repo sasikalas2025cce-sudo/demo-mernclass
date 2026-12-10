@@ -32,9 +32,9 @@ jobs:
         run: npm run build
 
       - name: Install backend dependencies
-        working-directory: ./server
+        working-directory: ./server/server
         run: npm ci
 
       - name: Run API tests
-        working-directory: ./server
+        working-directory: ./server/server
         run: npm test
