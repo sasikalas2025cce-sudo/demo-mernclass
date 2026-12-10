@@ -1,14 +1,12 @@
-
 name: React Express CI
 
 on:
   push:
     branches:
-      - main
-
+      - master
   pull_request:
     branches:
-      - main
+      - master
 
 jobs:
   test:
@@ -21,7 +19,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 20
 
       - name: Install frontend dependencies
         working-directory: ./my-project
@@ -32,9 +30,23 @@ jobs:
         run: npm run build
 
       - name: Install backend dependencies
-        working-directory: ./server/server
+        working-directory: ./server
         run: npm ci
 
       - name: Run API tests
-        working-directory: ./server/server
+        working-directory: ./server
         run: npm test
+
+  snyk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Snyk security check on server and my-project
+        uses: snyk/actions/node@master
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+        with:
+          args: --all-projects --severity-threshold=high
