@@ -1,0 +1,73 @@
+2026-12-04T09:11:17.106Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:11:17.115Z [INFO]: Server running on port 5000
+2026-12-04T09:11:17.116Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:11:31.777Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:11:31.801Z [INFO]: Server running on port 5000
+2026-12-04T09:11:31.801Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:11:33.859Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:11:33.880Z [INFO]: Server running on port 5000
+2026-12-04T09:11:33.883Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:11:38.000Z [INFO]: User connected: o4xiH02pCmV9jUcRAAAA
+2026-12-04T09:11:38.012Z [INFO]: Poonthalir joined general chat
+2026-12-04T09:11:38.965Z [INFO]: User connected: Wihz-lse8FVXRdXEAAAB
+2026-12-04T09:11:38.974Z [INFO]: Mothishya joined general chat
+2026-12-04T09:14:18.124Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:14:18.155Z [INFO]: Server running on port 5000
+2026-12-04T09:14:18.156Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:14:18.246Z [INFO]: User connected: oXLmVbZYTvegSXJ4AAAA
+2026-12-04T09:14:18.271Z [INFO]: User connected: Z6sPZ1yQdEq-vXe0AAAB
+2026-12-04T09:14:18.285Z [INFO]: Mothishya joined general chat
+2026-12-04T09:14:18.307Z [INFO]: Poonthalir joined general chat
+2026-12-04T09:39:42.825Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:39:42.873Z [INFO]: Server running on port 5000
+2026-12-04T09:39:42.874Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:41:11.398Z [INFO]: MongoDB Connected Successfully
+2026-12-04T09:41:11.505Z [INFO]: Server running on port 5000
+2026-12-04T09:41:11.509Z [INFO]: Socket.IO is ready for connections
+2026-12-04T09:41:35.284Z [INFO]: Student Mothishya added successfully
+2026-12-04T09:44:45.551Z [INFO]: User connected: sv7JmLS1G8HHgUSJAAAA
+2026-12-04T09:44:45.610Z [INFO]: Poonthalir joined general chat
+2026-12-04T09:54:18.336Z [INFO]: User connected: fqdiiMLYnsuI2Wp7AAAB
+2026-12-04T09:54:18.370Z [INFO]: Mothishya joined general chat
+2026-12-04T09:56:31.735Z [INFO]: User disconnected: sv7JmLS1G8HHgUSJAAAA
+2026-12-04T09:56:31.743Z [INFO]: User disconnected: fqdiiMLYnsuI2Wp7AAAB
+2026-12-04T09:58:34.427Z [INFO]: User connected: Oc8CXTp1u_SI--gMAAAC
+2026-12-04T09:58:34.548Z [INFO]: Poonthalir joined general chat
+2026-12-04T09:58:34.718Z [INFO]: User connected: G0pbOiT0B48kslbQAAAD
+2026-12-04T09:58:34.753Z [INFO]: Mothishya joined general chat
+2026-12-04T10:00:26.620Z [INFO]: MongoDB Connected Successfully
+2026-12-04T10:00:26.649Z [INFO]: Server running on port 5000
+2026-12-04T10:00:26.650Z [INFO]: Socket.IO is ready for connections
+2026-12-07T04:10:24.539Z [INFO]: Student Test Student added successfully
+2026-12-07T04:10:24.640Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:10:24.666Z [INFO]: Student First Student added successfully
+2026-12-07T04:10:24.703Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:15:25.496Z [INFO]: Student Test Student added successfully
+2026-12-07T04:15:25.557Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:15:25.580Z [INFO]: Student First Student added successfully
+2026-12-07T04:15:25.593Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:27:24.054Z [INFO]: Student Test Student added successfully
+2026-12-07T04:27:24.107Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:27:24.133Z [INFO]: Student First Student added successfully
+2026-12-07T04:27:24.148Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:49:48.278Z [INFO]: Home route accessed
+2026-12-07T04:49:48.360Z [INFO]: Student Test Student added successfully
+2026-12-07T04:49:48.384Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:49:48.406Z [INFO]: Student First Student added successfully
+2026-12-07T04:49:48.428Z [ERROR]: Student insertion error: E11000 duplicate key error collection: chatconnect_test.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:51:39.749Z [INFO]: Home route accessed
+2026-12-07T04:51:39.858Z [INFO]: Student Test Student added successfully
+2026-12-07T04:51:39.876Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:51:39.906Z [INFO]: Student First Student added successfully
+2026-12-07T04:51:39.924Z [ERROR]: Student insertion error: E11000 duplicate key error collection: chatconnect_test.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T06:29:12.747Z [INFO]: MongoDB Connected Successfully
+2026-12-07T06:29:12.760Z [INFO]: Server running on port 5000
+2026-12-07T06:29:12.761Z [INFO]: Socket.IO is ready for connections
+2026-12-07T06:31:12.250Z [INFO]: Student Postman Student added successfully
+2026-12-07T08:37:05.524Z [INFO]: MongoDB Connected Successfully
+2026-12-07T08:37:05.542Z [INFO]: Server running on port 5000
+2026-12-07T08:37:05.543Z [INFO]: Socket.IO is ready for connections
+2026-12-07T08:37:16.073Z [INFO]: MongoDB Connected Successfully
+2026-12-07T08:37:16.083Z [INFO]: Server running on port 5000
+2026-12-07T08:37:16.084Z [INFO]: Socket.IO is ready for connections
+2026-12-07T08:39:40.721Z [INFO]: Student Postman Student added successfully

@@ -1,0 +1,10 @@
+2026-12-07T04:10:24.640Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:10:24.703Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:15:25.557Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:15:25.593Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:27:24.107Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:27:24.148Z [ERROR]: Student insertion error: E11000 duplicate key error collection: student_management.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:49:48.384Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:49:48.428Z [ERROR]: Student insertion error: E11000 duplicate key error collection: chatconnect_test.students index: rollNo_1 dup key: { rollNo: "TEST103" }
+2026-12-07T04:51:39.876Z [ERROR]: Student insertion error: Student validation failed: name: Path `name` is required.
+2026-12-07T04:51:39.924Z [ERROR]: Student insertion error: E11000 duplicate key error collection: chatconnect_test.students index: rollNo_1 dup key: { rollNo: "TEST103" }
