@@ -22,15 +22,15 @@ jobs:
           node-version: 22
 
       - name: Install frontend dependencies
-        working-directory: ./frontend
+        working-directory: ./my-project
         run: npm ci
 
       - name: Build frontend
-        working-directory: ./frontend
+        working-directory: ./my-project
         run: npm run build
 
       - name: Install backend dependencies
-        working-directory: ./backend
+        working-directory: ./server/server
         run: npm ci
 
       - name: Setup Snyk
@@ -42,5 +42,5 @@ jobs:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
 
       - name: Run API tests
-        working-directory: ./backend
+        working-directory: ./server/server
         run: npm test
